@@ -1,24 +1,57 @@
+/* Reset default margin and padding */
+body, h1, h2, h3, p, hr {
+  margin: 0;
+  padding: 0;
+}
+
+/* Apply a background color and set the font for the body */
 body {
-    background-image: url("imgs/background.jpg");
-    background-color: #cccccc;
-   }
+  font-family: 'Arial', sans-serif;
+  background-color: #333;
+  color: white;
+  text-align: center;
+}
 
-   .p1 {
-    font-family: "Franklin Gothic Medium";
-  }
-  
-  .p2 {
-    font-family: "Leelawadee UI";
-  }
+/* Style the heading elements */
+h3 {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 28px;
+  color: #fff;
+}
 
- .p3 {
-    font-family: "Franklin Gothic Medium";
-    font-size:8px;
-  }
-  .p4 {
-    font-family: "Franklin Gothic Medium";
-    font-size:10px;
-  }
-  
+/* Style the horizontal rule (hr) */
+hr {
+  background-color: grey;
+}
 
-  
+/* Style the primary text color */
+.p1 {
+  color: #5c5c5c;
+}
+
+/* Add spacing to paragraphs */
+.p2 {
+  margin: 10px 0;
+}
+
+/* Style the <b> elements */
+b {
+  color: #e6e6e6;
+}
+
+/* Style links */
+a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Style the social media icons */
+.social-icons a {
+  margin: 0 10px;
+}
+
+/* Style the "Made with ❤️" text */
+.made-with-love {
+  font-size: 14px;
+  color: #ff69b4;
+}

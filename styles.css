@@ -12,6 +12,9 @@
 
 body {
   margin: 0;
+  /* no accidental text selection with the mouse */
+  -webkit-user-select: none;
+  user-select: none;
   background: var(--bg);
   color: var(--steel);
   font: 17px/1.55 Saira, "Segoe UI", system-ui, sans-serif;
@@ -34,7 +37,7 @@ a:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
   padding-block: 32px;
 }
 .dragon { position: relative; width: 100%; max-width: 580px; justify-self: end; }
-.dragon img { display: block; width: 100%; height: auto; }
+.dragon img { -webkit-user-drag: none; display: block; width: 100%; height: auto; }
 /* glow over the eye */
 .dragon::after {
   content: "";

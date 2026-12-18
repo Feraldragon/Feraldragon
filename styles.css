@@ -97,6 +97,18 @@ h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; line-height: 1.1; }
 .free { background: #c9d2dc; color: #0a1420; padding-block: clamp(40px, 5vw, 68px); }
 .free p { margin-top: 14px; max-width: 34em; font-size: clamp(19px, 1.9vw, 24px); line-height: 1.4; }
 
+/* Countdowns */
+.count { background: var(--deep); padding-block: clamp(44px, 6vw, 80px); }
+.count ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; list-style: none; }
+.count li { display: grid; gap: 6px; padding: 22px; background: #0c2a4c; font-variant-numeric: tabular-nums; }
+.count li:first-child { background: var(--violet); color: #0b0318; }
+.count h3 { font-size: 19px; font-weight: 500; }
+.count strong { font-size: clamp(32px, 3.3vw, 44px); font-weight: 800; line-height: 1.1; }
+.count span { color: #9cc4f0; }
+.count li:first-child span { color: inherit; }
+@media (max-width: 900px) { .count ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .count ul { grid-template-columns: 1fr; } }
+
 footer { padding-block: 32px; color: var(--muted); font-size: 15px; }
 
 @media (max-width: 640px) {

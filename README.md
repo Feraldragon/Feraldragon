@@ -4,6 +4,13 @@
 
 I'm 24, from **Estonia**, and also known as **Avernys**. I build bots and help translate software and games.
 
+**Things I've built:**
+- **Sentivion**: a native Windows bot for Twitch and Discord (C++)
+- **Miner 11 Pro**: a 2D digging and building game for the browser (JavaScript)
+- **Chompers**: a multiplayer browser game (TypeScript)
+- **World Presence**: a Minecraft mod that shows your world on Discord (Java)
+- **Safe World Backup**: a Minecraft mod for verified world backups (Java)
+
 **Translations I've worked on:** [Lumberjack's Dynasty](https://store.steampowered.com/app/968970/Lumberjacks_Dynasty/) · [OBS Studio](https://obsproject.com/) · [BTTV Android](https://github.com/bttv-android/bttv) · [PufferPanel](https://pufferpanel.com/) · VPN Master
 
 **When I'm not coding:** games, music, art and video editing

@@ -112,7 +112,17 @@ h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; line-height: 1.1; }
 @media (max-width: 900px) { .count ul { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .count ul { grid-template-columns: 1fr; } }
 
-footer { padding-block: 32px; color: var(--muted); font-size: 15px; }
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 32px;
+  padding-block: 32px;
+  color: var(--muted);
+  font-size: 15px;
+}
+#subs b { color: var(--violet); font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; }
 
 @media (max-width: 640px) {
   .hero { grid-template-columns: 1fr; min-height: 0; gap: 4px; padding-bottom: 44px; }

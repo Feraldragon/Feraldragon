@@ -1,8 +1,8 @@
-<a href="https://feraldragon.github.io/Feraldragon/"><img src="imgs/banner.svg" width="100%" alt="Feraldragon. I build bots, I break things and fix them live."></a>
+<a href="https://feraldragon.github.io/Feraldragon/"><img src="imgs/banner.svg" width="100%" alt="Feraldragon. I build bots, I break things and fix them again."></a>
 
 ### Hi, I'm Feraldragon 👋
 
-I'm 24, from **Estonia**, and also known as **Avernys**. I build bots, stream on Twitch and help translate software and games.
+I'm 24, from **Estonia**, and also known as **Avernys**. I build bots and help translate software and games.
 
 **Translations I've worked on:** [Lumberjack's Dynasty](https://store.steampowered.com/app/968970/Lumberjacks_Dynasty/) · [OBS Studio](https://obsproject.com/) · [BTTV Android](https://github.com/bttv-android/bttv) · [PufferPanel](https://pufferpanel.com/) · VPN Master
 

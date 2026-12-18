@@ -47,19 +47,6 @@ h1 { font-size: clamp(44px, 6.4vw, 84px); font-weight: 800; line-height: 1; lett
 .lead { margin: 18px 0 10px; font-size: clamp(20px, 2vw, 26px); font-weight: 500; line-height: 1.3; }
 .lead + p { color: var(--muted); }
 
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
-nav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 46px;
-  padding: 0 15px;
-  border: 1px solid #34465a;
-  font-weight: 500;
-  transition: background .15s, border-color .15s;
-}
-nav a:hover { border-color: var(--blue); background: var(--deep); }
-nav .main { background: var(--violet); border-color: var(--violet); color: #0b0318; font-weight: 700; }
-nav .main:hover { background: #b88fff; border-color: #b88fff; }
 
 /* Translations */
 h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; line-height: 1.1; }

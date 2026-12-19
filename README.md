@@ -2,7 +2,7 @@
 
 ### Hi, I'm Feraldragon 👋
 
-I'm 24, from **Estonia**, and also known as **Avernys**. I build bots and help translate software and games.
+I'm 24, from **Estonia**, and also known as **Avernys**. I build bots, host servers and help translate software and games.
 
 **Things I've built:**
 - **Sentivion**: a native Windows bot for Twitch and Discord (C++)

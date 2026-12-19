@@ -77,6 +77,26 @@ h3 { font-size: 23px; font-weight: 700; line-height: 1.2; }
 .top p { font-size: 19px; line-height: 1.45; }
 .top small { margin-top: 0; color: inherit; font-weight: 700; }
 
+/* Servers */
+.host { background: #c9d2dc; color: #0a1420; padding-block: clamp(44px, 6vw, 80px); }
+.host ul { display: grid; gap: 14px; margin-top: 28px; list-style: none; }
+.host li a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px 32px;
+  padding: 24px 28px;
+  background: #0a1420;
+  color: var(--steel);
+  transition: background .25s;
+}
+.host li a:hover { background: var(--deep); }
+.host h3 { font-size: clamp(21px, 2.4vw, 30px); }
+.host li p { margin-top: 4px; color: var(--muted); }
+.host strong { display: block; color: #c19bff; font-size: clamp(34px, 3.8vw, 50px); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.host span { color: var(--muted); font-size: 15px; }
+
 /* Translations */
 h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; line-height: 1.1; }
 .work { padding-block: clamp(44px, 6vw, 80px); }

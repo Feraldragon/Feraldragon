@@ -94,22 +94,6 @@ h3 { font-size: 23px; font-weight: 700; line-height: 1.2; }
 a.server:hover { background: var(--deep); }
 .host h3 { font-size: clamp(21px, 2.4vw, 30px); }
 .host li p { margin-top: 4px; color: var(--muted); }
-.server button {
-  margin: 10px 0 0 -12px;
-  padding: 6px 12px;
-  min-height: 40px;
-  border: 0;
-  background: none;
-  color: #9cc4f0;
-  font: inherit;
-  font-size: 16px;
-  text-align: left;
-  overflow-wrap: anywhere;
-  cursor: pointer;
-  transition: background .25s;
-}
-.server button:hover { background: var(--deep); }
-.server button:focus-visible { outline: 3px solid var(--violet); }
 .host strong { display: block; color: #c19bff; font-size: clamp(34px, 3.8vw, 50px); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
 .server > :last-child { min-width: 168px; }
 .host span { color: var(--muted); font-size: 15px; }

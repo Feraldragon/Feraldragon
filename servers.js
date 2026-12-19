@@ -7,7 +7,7 @@
 // A server with neither is shown as offline.
 const SERVERS = [
   { game: "DayZ", slug: "dayz", id: 21568012, name: "FROSTBITE | Namalsk Survival" },
-  { game: "Minecraft", name: "Minecraft server", address: "swi-55854.dg.vg:26537" },
+  { game: "Minecraft", name: "FROSTBITE | Survival", address: "swi-55854.dg.vg:26537" },
   { game: "Rust", slug: "rust", id: 21650971, name: "FROSTBITE | 5X Nodes | Vanilla+" },
 ];
 

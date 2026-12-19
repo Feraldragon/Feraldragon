@@ -97,6 +97,12 @@ a.server:hover { background: var(--deep); }
 .host strong { display: block; color: #c19bff; font-size: clamp(34px, 3.8vw, 50px); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
 .server > :last-child { min-width: 168px; }
 .host span { color: var(--muted); font-size: 15px; }
+#discord { margin-top: 14px; background: var(--violet); color: #0b0318; }
+#discord:hover { background: #b088ff; }
+#discord :is(p, strong, span) { color: inherit; }
+#discord p { margin-top: 4px; }
+.numbers { display: flex; gap: 32px; }
+.numbers[hidden] { display: none; }
 
 /* Translations */
 h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; line-height: 1.1; }

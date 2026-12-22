@@ -11,6 +11,13 @@ I'm 24, from **Estonia**, and also known as **Avernys**. I build bots, host serv
 - **World Presence**: a Minecraft mod that shows your world on Discord (Java)
 - **Safe World Backup**: a Minecraft mod for verified world backups (Java)
 
+**Servers I host:**
+- **DayZ**: [FROSTBITE | Namalsk Survival](https://gamemonitoring.net/dayz/servers/21568012)
+- **Minecraft**: [FROSTBITE | Enhanced Survival](https://gamemonitoring.net/minecraft/servers/21693597)
+- **Rust**: [FROSTBITE | 5X Nodes | Vanilla+](https://gamemonitoring.net/rust/servers/21650971)
+
+Join the community: [Frostbite Network on Discord](https://discord.gg/CHQSSra4MZ)
+
 **Translations I've worked on:** [Lumberjack's Dynasty](https://store.steampowered.com/app/968970/Lumberjacks_Dynasty/) · [OBS Studio](https://obsproject.com/) · [BTTV Android](https://github.com/bttv-android/bttv) · [PufferPanel](https://pufferpanel.com/) · VPN Master
 
 **When I'm not coding:** games, music, art and video editing

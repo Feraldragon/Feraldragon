@@ -26,7 +26,16 @@ function timeLeft(event, now) {
   };
 }
 
+// Age in the intro, counted from the birth date.
+const BORN = { year: 2002, month: 7, day: 6 };
+function ageOn(now) {
+  const month = now.getMonth() + 1;
+  const hadBirthday = month > BORN.month || (month === BORN.month && now.getDate() >= BORN.day);
+  return now.getFullYear() - BORN.year - (hadBirthday ? 0 : 1);
+}
+
 if (typeof document !== "undefined") {
+  const age = document.getElementById("age");
   const list = document.getElementById("countdowns");
   const two = (n) => String(n).padStart(2, "0");
   const items = EVENTS.map((event) => {
@@ -39,6 +48,7 @@ if (typeof document !== "undefined") {
   let order = "";
   const tick = () => {
     const now = new Date();
+    age.textContent = ageOn(now);
     for (const item of items) {
       const t = (item.left = timeLeft(item.event, now));
       item.big.textContent = t.today ? "Today!" : t.days + (t.days === 1 ? " day" : " days");

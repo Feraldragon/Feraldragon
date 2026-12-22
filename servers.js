@@ -3,7 +3,7 @@
 //   https://gamemonitoring.net/dayz/servers/21568012  ->  id: 21568012
 const SERVERS = [
   { game: "DayZ", slug: "dayz", id: 21568012, name: "FROSTBITE | Namalsk Survival" },
-  { game: "Minecraft", slug: "minecraft", id: 21693597, name: "FROSTBITE | Survival" },
+  { game: "Minecraft", slug: "minecraft", id: 21693597, name: "FROSTBITE | Enhanced Survival" },
   { game: "Rust", slug: "rust", id: 21650971, name: "FROSTBITE | 5X Nodes | Vanilla+" },
 ];
 
